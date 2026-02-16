@@ -102,7 +102,8 @@ if sshd -t; then
     echo -e "${GREEN}✓ SSH configuration is valid${NC}"
     
     # Restart SSH service
-    systemctl restart sshd
+    echo -e "${ORANGE}✓ SSH service restart attampt ${NC}"
+    systemctl restart ssh
     echo -e "${GREEN}✓ SSH service restarted${NC}"
 else
     echo -e "${RED}✗ SSH configuration has errors!${NC}"
